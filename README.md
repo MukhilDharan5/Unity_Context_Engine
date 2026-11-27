@@ -231,3 +231,7 @@ UNITY_CONTEXT_TEST_BUS=1 UNITY_AUTOMATION_SOURCE=../Unity_Automation_Engine \
 [i3 IPC](https://i3wm.org/docs/ipc.html) ·
 [Hyprland IPC](https://wiki.hypr.land/IPC/) ·
 [EWMH](https://specifications.freedesktop.org/wm/latest-single/)
+
+## Relationship to other Unity projects
+
+[Unity Linux](https://github.com/MukhilDharan5/Unity_Linux) supplies optional paired-device observations over its approved read API. Context Engine publishes requested readings to [Unity Automation Engine](https://github.com/MukhilDharan5/Unity_Automation_Engine) through the Context Sink API; Automation requests its own permission for device actions. Context Engine can also run independently for local desktop observations. See the [Unity hub](https://github.com/MukhilDharan5/Unity) for the broader platform.
